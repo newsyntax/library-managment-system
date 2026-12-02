@@ -34,12 +34,12 @@ const Sidebar = ({ isOpen }) => {
         ))}
       </ul>
 
-      <div className="flex flex-col items-center gap-4">
-        <button className="px-4 py-2  border-neutral-950 border-2 rounded-lg">
-          ورود
-        </button>
-        <button className="px-4 py-2  bg-neutral-950 text-white rounded-lg">
+      <div className="flex w-full flex-col items-center gap-4">
+        <button className="p-2 w-full flex items-center justify-center text-white bg-neutral-950  border-neutral-950 border-2 rounded-lg">
           ثبت نام رایگان
+        </button>
+        <button className="p-2  w-full flex items-center justify-center  border-neutral-950 border-2 rounded-lg">
+          ورود
         </button>
       </div>
     </motion.aside>
