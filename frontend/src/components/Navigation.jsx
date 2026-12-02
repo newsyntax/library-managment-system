@@ -4,6 +4,15 @@ import { useState } from "react";
 const Navigation = () => {
   const [isOpen, setIsOpnen] = useState(false);
 
+  const [activeItem, setActiveItem] = useState("home");
+  const navItems = [
+    { id: "home", title: "خانه" },
+    { id: "features", title: "ویژگی‌ها" },
+    { id: "prices", title: "تعرفه‌ها" },
+    { id: "blog", title: "بلاگ" },
+    { id: "contact-us", title: "تماس با ما" },
+  ];
+
   return (
     <div>
       <div
@@ -15,22 +24,22 @@ const Navigation = () => {
       <nav className="pt-6 hidden lg:block">
         <div className="flex items-center justify-between">
           <h4 className="nav__title">سامانه مدیریت کتابخانه</h4>
-          <ul className="flex items-center gap-6 text-lg">
-            <li>
-              <a href="#">خانه</a>
-            </li>
-            <li>
-              <a href="#">ویژگی‌ها</a>
-            </li>
-            <li>
-              <a href="#">تعرفه‌ها</a>
-            </li>
-            <li>
-              <a href="#">بلاگ</a>
-            </li>
-            <li>
-              <a href="#">تماس با ما</a>
-            </li>
+          <ul className="flex items-center gap-6 text-lg ">
+            {navItems.map((item) => (
+              <li
+                key={item.id}
+                onClick={() => setActiveItem(item.id)}
+                className={`
+              
+              
+              ${
+                activeItem === item.id
+                  ? "w-full  transition ease-linear duration-100 px-6 text-center py-2  bg-neutral-950 text-white rounded-2xl"
+                  : "w-full"
+              }`}>
+                <a href="#">{item.title}</a>
+              </li>
+            ))}
           </ul>
 
           <div className="flex items-center gap-4">

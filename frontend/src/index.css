@@ -24,6 +24,11 @@
   font-family: "extra-black";
   src: url("./assets/fonts/IRANYekanX-ExtraBlack.ttf") format("truetype");
 }
+/* 
+@theme {
+  --breakpoint-2xs:  
+;
+} */
 
 body {
   font-family: "regular";
