@@ -12,12 +12,12 @@ const App = () => {
       <div className="container">
         <Navigation />
         <Header />
-        {/* 
+
         <Trusted />
         <Features />
         <SubsecriptionPlans />
         <Articles />
-        <CopyRight /> */}
+        <CopyRight />
       </div>
     </div>
   );
